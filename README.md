@@ -226,24 +226,24 @@ Use Swagger UI for request schemas, authentication requirements, and the complet
 
 ```text
 src/
-+-- main/
-|   +-- java/com/example/pathshala_plus_backend/
-|   |   +-- controller/       REST controllers
-|   |   +-- service/          Service interfaces
-|   |   +-- serviceimpl/      Service implementations
-|   |   +-- repository/       Spring Data repositories
-|   |   +-- entity/           JPA entities
-|   |   +-- dto/              Request and response DTOs
-|   |   +-- security/         JWT and security configuration
-|   |   +-- config/           Application configuration
-|   |   +-- exceptions/       Exception types and handlers
-|   +-- resources/
-|       +-- db/migration/     Flyway migrations
-|       +-- application-*.yaml
-+-- test/
-    +-- java/                 Automated tests
+├── main/
+│   ├── java/com/example/pathshala_plus_backend/
+│   │   ├── controller/       REST controllers
+│   │   ├── service/          Service interfaces
+│   │   ├── serviceimpl/      Service implementations
+│   │   ├── repository/       Spring Data repositories
+│   │   ├── entity/           JPA entities
+│   │   ├── dto/              Request and response DTOs
+│   │   ├── security/         JWT and security configuration
+│   │   ├── config/           Application configuration
+│   │   └── exceptions/       Exception types and handlers
+│   └── resources/
+│       ├── db/migration/     Flyway migrations
+│       └── application-*.yaml
+└── test/
+    └── java/                 Automated tests
 ```
 
 ## License
 
-No license has been specified for this project.
+This project is currently not licensed for public use or redistribution. All rights reserved.
