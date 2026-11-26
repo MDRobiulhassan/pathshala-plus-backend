@@ -225,23 +225,39 @@ Use Swagger UI for request schemas, authentication requirements, and the complet
 ## Project Structure
 
 ```text
-src/
-├── main/
-│   ├── java/com/example/pathshala_plus_backend/
-│   │   ├── controller/       REST controllers
-│   │   ├── service/          Service interfaces
-│   │   ├── serviceimpl/      Service implementations
-│   │   ├── repository/       Spring Data repositories
-│   │   ├── entity/           JPA entities
-│   │   ├── dto/              Request and response DTOs
-│   │   ├── security/         JWT and security configuration
-│   │   ├── config/           Application configuration
-│   │   └── exceptions/       Exception types and handlers
-│   └── resources/
-│       ├── db/migration/     Flyway migrations
-│       └── application-*.yaml
-└── test/
-    └── java/                 Automated tests
+├── src/
+│   ├── main/
+│   │   ├── java/com/example/pathshala_plus_backend/
+│   │   │   ├── advices/        API response wrappers and global exception handling
+│   │   │   ├── config/         Application configuration and JPA auditing
+│   │   │   ├── controller/     REST API controllers
+│   │   │   ├── dto/
+│   │   │   │   ├── request/    API request DTOs
+│   │   │   │   └── response/   API response DTOs
+│   │   │   ├── entity/         JPA entities
+│   │   │   ├── enums/          Application enums
+│   │   │   ├── event/          Application events
+│   │   │   ├── exceptions/     Custom exceptions and security handlers
+│   │   │   ├── handler/        OAuth2 authentication handlers
+│   │   │   ├── listener/       Event listeners
+│   │   │   ├── Mapper/         Object mappers
+│   │   │   ├── model/          Application data models
+│   │   │   ├── repository/     Spring Data JPA repositories
+│   │   │   ├── security/       JWT authentication and authorization
+│   │   │   ├── service/        Service interfaces
+│   │   │   ├── serviceimpl/    Service implementations
+│   │   │   ├── supabase/       Supabase storage integration
+│   │   │   ├── util/           Utility classes
+│   │   │   └── PathshalaPlusBackendApplication.java
+│   │   └── resources/
+│   │       ├── db/migration/   Flyway database migrations
+│   │       ├── application-dev.yaml
+│   │       ├── application-local.yaml
+│   │       └── application-prod.yaml
+│   └── test/
+│       └── java/               Automated tests
+├── Dockerfile                  Backend container configuration
+├── docker-compose.yml          Docker services configuration
 ```
 
 ## License
