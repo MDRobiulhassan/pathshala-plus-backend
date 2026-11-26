@@ -251,9 +251,9 @@ Use Swagger UI for request schemas, authentication requirements, and the complet
 │   │   │   └── PathshalaPlusBackendApplication.java
 │   │   └── resources/
 │   │       ├── db/migration/   Flyway database migrations
-│   │       ├── application-dev.yaml
-│   │       ├── application-local.yaml
-│   │       └── application-prod.yaml
+│   │       ├── application-dev.yaml    Development Configuration
+│   │       ├── application-local.yaml  Local Configuration
+│   │       └── application-prod.yaml   Production Configuration
 │   └── test/
 │       └── java/               Automated tests
 ├── Dockerfile                  Backend container configuration
